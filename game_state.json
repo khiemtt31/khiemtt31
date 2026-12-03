@@ -1,0 +1,23 @@
+{
+  "board": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
+  "status": "YOUR_TURN",
+  "winner": null,
+  "win_line": null,
+  "move_count": 0,
+  "games_played": 0,
+  "player_wins": 0,
+  "bot_wins": 0,
+  "draws": 0,
+  "last_player": null,
+  "last_move": null
+}
