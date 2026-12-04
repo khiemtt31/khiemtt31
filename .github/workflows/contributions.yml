@@ -35,4 +35,6 @@ jobs:
           if ! git diff --cached --quiet; then
             git commit -m "chore(stats): refresh contribution summaries"
             git push
+            curl -sf "https://purge.jsdelivr.net/gh/khiemtt31/khiemtt31@main/assets/contributions-dark.svg" >/dev/null || true
+            curl -sf "https://purge.jsdelivr.net/gh/khiemtt31/khiemtt31@main/assets/contributions-light.svg" >/dev/null || true
           fi

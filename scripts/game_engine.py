@@ -18,6 +18,7 @@ TILES_DIR = ROOT / "assets" / "xo"
 README_PATH = ROOT / "README.md"
 
 REPO_SLUG = "khiemtt31/khiemtt31"
+CDN_BASE = f"https://cdn.jsdelivr.net/gh/{REPO_SLUG}@main/assets/xo"
 COORDS = ["A1", "B1", "C1", "A2", "B2", "C2", "A3", "B3", "C3"]
 WIN_LINES = [
     (0, 1, 2), (3, 4, 5), (6, 7, 8),
@@ -239,12 +240,12 @@ def render_readme_game_block(state: dict[str, Any]) -> str:
             if mark == "X":
                 img_name = "x-win.svg" if idx in win_line else "x.svg"
                 tiles_html.append(
-                    f'<a href="#user-content-tic-tac-toe"><img src="./assets/xo/{img_name}?v={v}" width="58" height="58" alt="X at {coord}" /></a>'
+                    f'<a href="#user-content-tic-tac-toe"><img src="{CDN_BASE}/{img_name}?v={v}" width="58" height="58" alt="X at {coord}" /></a>'
                 )
             elif mark == "O":
                 img_name = "o-win.svg" if idx in win_line else "o.svg"
                 tiles_html.append(
-                    f'<a href="#user-content-tic-tac-toe"><img src="./assets/xo/{img_name}?v={v}" width="58" height="58" alt="O at {coord}" /></a>'
+                    f'<a href="#user-content-tic-tac-toe"><img src="{CDN_BASE}/{img_name}?v={v}" width="58" height="58" alt="O at {coord}" /></a>'
                 )
             else:
                 url = _issue_link(
@@ -252,7 +253,7 @@ def render_readme_game_block(state: dict[str, Any]) -> str:
                     f'Click "Create" (Submit new issue) to play X at {coord}. The board updates automatically in ~10 seconds.',
                 )
                 tiles_html.append(
-                    f'<a href="{url}"><img src="./assets/xo/empty-{coord}.svg?v={v}" width="58" height="58" alt="Play {coord}" /></a>'
+                    f'<a href="{url}"><img src="{CDN_BASE}/empty-{coord}.svg?v={v}" width="58" height="58" alt="Play {coord}" /></a>'
                 )
         row_blocks.append("  " + " ".join(tiles_html))
 

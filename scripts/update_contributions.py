@@ -21,6 +21,8 @@ README_PATH = ROOT / "README.md"
 
 CONTRIB_START = "<!-- CONTRIB:START -->"
 CONTRIB_END = "<!-- CONTRIB:END -->"
+CONTRIB_IMG_START = "<!-- CONTRIB_IMG:START -->"
+CONTRIB_IMG_END = "<!-- CONTRIB_IMG:END -->"
 OSS_START = "<!-- OSS:START -->"
 OSS_END = "<!-- OSS:END -->"
 
@@ -281,6 +283,25 @@ def main() -> int:
 
     if README_PATH.exists():
         content = README_PATH.read_text(encoding="utf-8")
+        cc = user["contributionsCollection"]
+        cal = cc["contributionCalendar"]
+        days = [d for w in cal["weeks"] for d in w.get("contributionDays", [])]
+        end_date = days[-1]["date"] if days else "latest"
+        ver = f'{cal["totalContributions"]}-{end_date}'
+        img_block = "\n".join([
+            CONTRIB_IMG_START,
+            '<div align="center">',
+            '  <a href="#user-content-github-contributions">',
+            '    <picture>',
+            f'      <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/{html.escape(args.username)}/{html.escape(args.username)}@main/assets/contributions-dark.svg?v={ver}" />',
+            f'      <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/{html.escape(args.username)}/{html.escape(args.username)}@main/assets/contributions-light.svg?v={ver}" />',
+            f'      <img src="https://cdn.jsdelivr.net/gh/{html.escape(args.username)}/{html.escape(args.username)}@main/assets/contributions-dark.svg?v={ver}" alt="GitHub contribution heatmap" width="100%" />',
+            '    </picture>',
+            '  </a>',
+            '</div>',
+            CONTRIB_IMG_END,
+        ])
+        content = replace_marker(content, CONTRIB_IMG_START, CONTRIB_IMG_END, img_block)
         content = replace_marker(content, CONTRIB_START, CONTRIB_END, render_contrib_summary_block(user))
         content = replace_marker(content, OSS_START, OSS_END, render_oss_block(user, args.username))
         README_PATH.write_text(content, encoding="utf-8")
