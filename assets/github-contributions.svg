@@ -17,14 +17,14 @@
       <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
     </circle>
     <text x="50" y="31" fill="#f8fafc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="14.5" font-weight="800" letter-spacing="0.6">GITHUB CONTRIBUTIONS</text>
-    <text x="888" y="31" text-anchor="end" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.8">2025-11-30 -&gt; 2026-12-03</text>
+    <text x="888" y="31" text-anchor="end" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.8">2025-11-30 -&gt; 2026-12-04</text>
 
     <!-- KPI Strip -->
     <g transform="translate(32, 52)">
       <rect width="162" height="52" rx="10" fill="#0d1422" stroke="#1e293b" stroke-width="1.1"/>
       <rect width="162" height="2" rx="1" fill="#34d399" opacity="0.75"/>
       <text x="14" y="20" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.8" font-weight="700">1Y CONTRIBUTIONS</text>
-      <text x="14" y="42" fill="#f8fafc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="20" font-weight="800">127</text>
+      <text x="14" y="42" fill="#f8fafc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="20" font-weight="800">128</text>
     </g>
     <g transform="translate(206, 52)">
       <rect width="162" height="52" rx="10" fill="#0d1422" stroke="#1e293b" stroke-width="1.1"/>
@@ -437,10 +437,11 @@
     <rect x="856.4" y="153.2" width="11.5" height="11.5" rx="2.5" fill="#161b22" stroke="#0b101b" stroke-opacity="0.45" stroke-width="0.6"></rect>
     <rect x="856.4" y="168.4" width="11.5" height="11.5" rx="2.5" fill="#161b22" stroke="#0b101b" stroke-opacity="0.45" stroke-width="0.6"></rect>
     <rect x="856.4" y="183.6" width="11.5" height="11.5" rx="2.5" fill="#161b22" stroke="#0b101b" stroke-opacity="0.45" stroke-width="0.6"></rect>
-    <rect x="856.4" y="198.8" width="11.5" height="11.5" rx="2.5" fill="#161b22" stroke="#0b101b" stroke-opacity="0.45" stroke-width="0.6"></rect>
+    <rect x="856.4" y="198.8" width="11.5" height="11.5" rx="2.5" fill="#0e4429" stroke="#0b101b" stroke-opacity="0.45" stroke-width="0.6"></rect>
+    <rect x="856.4" y="214.0" width="11.5" height="11.5" rx="2.5" fill="#161b22" stroke="#0b101b" stroke-opacity="0.45" stroke-width="0.6"></rect>
 
     <!-- Footer Meta & Legend -->
-    <text x="32" y="269" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">Active days: 62 · Peak day: 6 contributions</text>
+    <text x="32" y="269" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">Active days: 63 · Peak day: 6 contributions</text>
     <g transform="translate(762, 259)">
       <text x="-34" y="9" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">Less</text>
       <rect x="0" y="0" width="11" height="11" rx="2.5" fill="#161b22"/>
