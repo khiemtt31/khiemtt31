@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Snake — Tran Trong Khiem</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <a class="back" href="https://github.com/khiemtt31">← khiemtt31</a>
+      <div class="scores" aria-live="polite">
+        <span>Score <strong id="score">0</strong></span>
+        <span class="sep">·</span>
+        <span>Best <strong id="best">0</strong></span>
+      </div>
+    </header>
+
+    <section class="stage-wrap" aria-label="Snake game board">
+      <canvas id="board" width="480" height="480"></canvas>
+      <div id="overlay" class="overlay">
+        <p id="overlay-title" class="overlay-title">Snake</p>
+        <p id="overlay-sub" class="overlay-sub">Arrow keys or WASD to move · Space to pause</p>
+        <button id="start-btn" class="btn" type="button">Start</button>
+      </div>
+    </section>
+
+    <nav class="dpad" aria-label="Touch and click controls">
+      <button type="button" data-dir="up" aria-label="Move up">↑</button>
+      <div class="dpad-mid">
+        <button type="button" data-dir="left" aria-label="Move left">←</button>
+        <button type="button" data-dir="down" aria-label="Move down">↓</button>
+        <button type="button" data-dir="right" aria-label="Move right">→</button>
+      </div>
+    </nav>
+  </main>
+  <script src="./game.js"></script>
+</body>
+</html>
