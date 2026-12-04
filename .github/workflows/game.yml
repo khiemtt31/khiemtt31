@@ -1,11 +1,11 @@
-name: Cyber XO Mini-Game
+name: Tic-Tac-Toe
 
 on:
   issues:
     types: [opened]
 
 concurrency:
-  group: cyber-xo-board
+  group: xo-board
   cancel-in-progress: false
 
 permissions:
@@ -27,7 +27,7 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Process move and render SVG board
+      - name: Apply move and update README board
         env:
           ISSUE_TITLE: ${{ github.event.issue.title }}
           ISSUE_ACTOR: ${{ github.event.issue.user.login }}
@@ -41,9 +41,9 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add game_state.json assets/game-board.svg README.md
+          git add game_state.json README.md assets/xo
           if ! git diff --cached --quiet; then
-            git commit -m "chore(game): update Cyber XO board"
+            git commit -m "chore(game): update Tic-Tac-Toe board"
             git push
           fi
 

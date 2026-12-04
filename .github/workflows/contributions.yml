@@ -1,4 +1,4 @@
-name: Refresh Contribution SVGs
+name: Refresh Contributions
 
 on:
   schedule:
@@ -22,17 +22,17 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Regenerate contribution SVGs
+      - name: Regenerate contribution heatmap and README summaries
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 scripts/update_contributions.py --username khiemtt31
 
-      - name: Commit and push updated cards
+      - name: Commit and push updated stats
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/github-contributions.svg assets/oss-contributions.svg
+          git add assets/contributions-dark.svg assets/contributions-light.svg README.md
           if ! git diff --cached --quiet; then
-            git commit -m "chore(stats): refresh contribution SVGs"
+            git commit -m "chore(stats): refresh contribution summaries"
             git push
           fi
