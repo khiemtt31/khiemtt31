@@ -38,9 +38,9 @@
 <div align="center">
   <a href="#user-content-github-contributions">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/khiemtt31/khiemtt31@main/assets/contributions-dark.svg?v=128-2026-12-06" />
-      <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/khiemtt31/khiemtt31@main/assets/contributions-light.svg?v=128-2026-12-06" />
-      <img src="https://cdn.jsdelivr.net/gh/khiemtt31/khiemtt31@main/assets/contributions-dark.svg?v=128-2026-12-06" alt="GitHub contribution heatmap" width="100%" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/khiemtt31/khiemtt31@main/assets/contributions-dark.svg?v=123-2026-12-07" />
+      <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/khiemtt31/khiemtt31@main/assets/contributions-light.svg?v=123-2026-12-07" />
+      <img src="https://cdn.jsdelivr.net/gh/khiemtt31/khiemtt31@main/assets/contributions-dark.svg?v=123-2026-12-07" alt="GitHub contribution heatmap" width="100%" />
     </picture>
   </a>
 </div>
@@ -48,7 +48,7 @@
 
 <p align="center">
 <!-- CONTRIB:START -->
-<strong>128</strong> contributions in the past year &nbsp;·&nbsp; <strong>112</strong> commits &nbsp;·&nbsp; <strong>6</strong> PRs &nbsp;·&nbsp; <strong>1</strong> review &nbsp;·&nbsp; <strong>60</strong> active days &nbsp;·&nbsp; <strong>6d</strong> best streak
+<strong>123</strong> contributions in the past year &nbsp;·&nbsp; <strong>107</strong> commits &nbsp;·&nbsp; <strong>6</strong> PRs &nbsp;·&nbsp; <strong>1</strong> review &nbsp;·&nbsp; <strong>60</strong> active days &nbsp;·&nbsp; <strong>6d</strong> best streak
 <!-- CONTRIB:END -->
 </p>
 
