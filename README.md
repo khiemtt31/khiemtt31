@@ -38,9 +38,9 @@
 <div align="center">
   <a href="#user-content-github-contributions">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/khiemtt31/khiemtt31@main/assets/contributions-dark.svg?v=123-2026-12-07" />
-      <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/khiemtt31/khiemtt31@main/assets/contributions-light.svg?v=123-2026-12-07" />
-      <img src="https://cdn.jsdelivr.net/gh/khiemtt31/khiemtt31@main/assets/contributions-dark.svg?v=123-2026-12-07" alt="GitHub contribution heatmap" width="100%" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/khiemtt31/khiemtt31@main/assets/contributions-dark.svg?v=123-2026-12-08" />
+      <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/khiemtt31/khiemtt31@main/assets/contributions-light.svg?v=123-2026-12-08" />
+      <img src="https://cdn.jsdelivr.net/gh/khiemtt31/khiemtt31@main/assets/contributions-dark.svg?v=123-2026-12-08" alt="GitHub contribution heatmap" width="100%" />
     </picture>
   </a>
 </div>
